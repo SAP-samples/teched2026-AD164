@@ -1,4 +1,4 @@
-# Session AD164 - Generate agentic workflows using Managed Service for n8n in Joule Studio
+# Session AD164 - Generate agentic workflows using SAP-managed n8n in Joule Studio
 
 ## Description
 
@@ -6,7 +6,7 @@ This repository contains the material for the SAP TechEd 2026 session called Ses
 
 ## Overview
 
-This session introduces attendees to building and deploying agentic workflows using managed service for n8n in Joule Studio.
+This session introduces attendees to building and deploying agentic workflows using SAP-managed n8n in Joule Studio.
 
 The scenario is based on a real-world accounts payable use case: an invoice with a payment block exists in SAP S/4HANA Cloud. An AI agent retrieves the invoice and analyses it in the context of the related purchase order, goods receipt, and supplier contract. The agent's findings are presented to an approver through Joule Chat, enabling a conversational experience to review the details and make an informed decision. When the approver approves the invoice, the payment block is automatically removed in SAP S/4HANA Cloud.
 
@@ -18,7 +18,7 @@ SAP Business AI Platform provides agentic workflow capabilities, and n8n is the 
 
 The requirements to follow the exercises in this repository are:
 
-- Joule Studio
+- SAP Joule Studio
 - SAP S/4HANA Public Cloud
 
 ## Solution Progression
@@ -33,10 +33,10 @@ An AI agent is the entry point. It retrieves a payment-blocked invoice from S/4H
 
 | | Exercises 1 & 2 | Exercise 3 |
 |---|---|---|
-| **Entry point** | n8n Workflow | AI Agent or Joule Chat |
-| **S/4HANA data** | Invoice , Purchase Order | Invoice · Purchase Order|
+| **Entry point** | n8n Workflow | AI Agent |
+| **S/4HANA data** | Purchase Order | Invoice · PO · Goods Receipt · Purchasing Info Record |
 | **Human decision** | AP Clerk via SAP Task Center | AP Clerk via SAP Task Center |
-| **Outcome** | Invoice approved / rejected | Invoice approved / rejected|
+| **Outcome** | Invoice approved / rejected | Invoice approved / rejected · payment block released |
 
 ## Exercises
 
@@ -45,7 +45,7 @@ An AI agent is the entry point. It retrieves a payment-blocked invoice from S/4H
     - [Exercise 1.2 - Deploy and Test the Workflow](exercises/ex1#exercise-12---deploy-and-test-the-workflow)
 - [Exercise 2 - Create an Agent and Use it as a Step in the Workflow, Deploy and Test](exercises/ex2/)
     - [Exercise 2.1 - Build the Agent](exercises/ex2#exercise-21---build-the-agent)
-    - [Exercise 2.2 - Deploy and Test the Extended Solution](exercises/ex2#exercise-22---test-the-extended-solution)
+    - [Exercise 2.2 - Test the Extended Solution](exercises/ex2#exercise-22---test-the-extended-solution)
 - [Exercise 3 - Create Agent and Workflow in the Same Solution, Deploy and Test](exercises/ex3/)
     - [Exercise 3.1 - Build the Agent](exercises/ex3#exercise-31---build-the-agent)
     - [Exercise 3.2 - Deploy and Test the Solution](exercises/ex3#exercise-32---deploy-and-test-the-solution)
@@ -61,4 +61,4 @@ Please read the [SAP Open Source Code of Conduct](https://github.com/SAP-samples
 Support for the content in this repository is available during the actual time of the online session for which this content has been designed. Otherwise, you may request support via the [Issues](../../issues) tab.
 
 ## License
-Copyright (20xx-)20xx SAP SE or an SAP affiliate company and <your-project> contributors. Please see our [LICENSE](LICENSE) for copyright and license information. Detailed information including third-party components and their licensing/copyright information is available [via the REUSE tool](https://api.reuse.software/info/github.com/SAP/<your-project>).
+Copyright 2026 SAP SE or an SAP affiliate company and <your-project> contributors. Please see our [LICENSE](LICENSE) for copyright and license information. Detailed information including third-party components and their licensing/copyright information is available [via the REUSE tool](https://api.reuse.software/info/github.com/SAP/<your-project>).
