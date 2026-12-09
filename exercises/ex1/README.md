@@ -35,7 +35,7 @@ with username <br>AD164-0XX  (XX to be replaced with the number as provided)  an
 
 6. The **Create n8n Workflow** dialog opens. **Enter your solution name** (e.g. `AD164-00`, replacing `00` with your user number), **paste the following intent into the Intent Statement field**, and **click Create**:
     ```
-    Please create a workflow. The workflow should...Receive Invoice header data as input, do basic validation and submit the invoice for an approval to an AP clerk. AP Clerk receive Mail and Teams notifications. AP Clerk approve or reject the invoice.
+    Please create a workflow. The workflow should...Receive Invoice header data as input, do basic validation and submit the invoice for an approval to an AP clerk.AP Clerk approve or reject the invoice.
     ```
 <br>![](images/Step6.png)
 > Your **intent** is simply the business outcome you want. The Webagent translates it into requirement and specification documents, then builds the solution for you — you don't need to write any technical detail here.
